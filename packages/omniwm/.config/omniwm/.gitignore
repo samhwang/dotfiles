@@ -1,3 +1,6 @@
 *
-!settings.toml
 !.gitignore
+!settings.luau
+!shell/
+shell/*
+!shell/shell.luau
