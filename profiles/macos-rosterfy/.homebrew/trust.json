@@ -2,7 +2,9 @@
   "trustedformulae": [
     "anomalyco/tap/opencode-v2",
     "hashicorp/tap/terraform",
-    "lacework/tap/lacework-cli"
+    "lacework/tap/lacework-cli",
+    "mobile-dev-inc/tap/maestro",
+    "recyclarr/recyclarr/recyclarr"
   ],
   "trustedcasks": [
     "atomicjar/tap/testcontainers-desktop"
