@@ -1,5 +1,5 @@
 schema_version = 11
-selected_device = "receiver:f09298ea:slot:1"
+selected_device = "unit:933ab372"
 
 [devices."unit:30384703".identity]
 display_name = "POWERPLAY"
@@ -305,4 +305,81 @@ onboard_profiles = false
 button_spy = false
 sidetone = false
 
+[devices."unit:933ab372".identity]
+display_name = "MX Master 3"
+codename = "Wireless Mouse MX Master 3"
+kind = "mouse"
+
 [keyboard]
+
+[devices."unit:933ab372".identity.model_info]
+entity_count = 3
+unit_id = [
+    0,
+    0,
+    0,
+    0,
+]
+model_ids = [
+    45091,
+    16514,
+    0,
+]
+extended_model_id = 0
+
+[devices."unit:933ab372".identity.model_info.transports]
+usb = false
+equad = true
+btle = true
+bluetooth = false
+
+[devices."unit:933ab372".identity.capabilities]
+buttons = true
+pointer = true
+lighting = false
+scroll_inversion = true
+hires_wheel = true
+thumbwheel = true
+haptic_feedback = false
+haptic_panel = false
+dpi_gestures = true
+fn_lock = false
+os_layout = false
+report_rate = false
+backlight = false
+easy_switch = false
+virtual_thumbwheel = false
+pointer_scaling = false
+force_sensing = false
+disable_keys = false
+onboard_profiles = false
+button_spy = false
+sidetone = false
+
+[devices."unit:933ab372".links."direct:046d:b023".capabilities]
+buttons = true
+pointer = true
+lighting = false
+scroll_inversion = true
+hires_wheel = true
+thumbwheel = true
+haptic_feedback = false
+haptic_panel = false
+dpi_gestures = true
+fn_lock = false
+os_layout = false
+report_rate = false
+backlight = false
+easy_switch = false
+virtual_thumbwheel = false
+pointer_scaling = false
+force_sensing = false
+disable_keys = false
+onboard_profiles = false
+button_spy = false
+sidetone = false
+
+[devices."unit:933ab372".smartshift]
+mode = "ratchet"
+auto_disengage = 12
+tunable_torque = 0
