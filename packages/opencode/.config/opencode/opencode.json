@@ -4,8 +4,7 @@
   "plugins": [
     "@tarquinen/opencode-dcp@latest",
     "{env:HOME}/.dotfiles/plugins/ponytail/.opencode/plugins/",
-    "{env:HOME}/.dotfiles/plugins/i-have-adhd/.opencode/plugins/",
-    "{env:HOME}/.dotfiles/plugins/caveman/plugin.js"
+    "{env:HOME}/.dotfiles/plugins/i-have-adhd/.opencode/plugins/"
   ],
   "model": "opencode/big-pickle",
   "agents": {

@@ -37,3 +37,10 @@ export const RtkOpenCodePlugin: Plugin = async ({ $ }) => {
     },
   }
 }
+
+// OpenCode 2 requires a default export with an id and setup/effect; the V1 hook lives under `server`.
+export default {
+  id: "rtk",
+  async setup() {},
+  server: RtkOpenCodePlugin,
+}
